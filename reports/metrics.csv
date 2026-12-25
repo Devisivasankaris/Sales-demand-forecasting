@@ -1,0 +1,4 @@
+,MAE,RMSE,MAPE %
+XGBoost,51.77,68.55,4.53
+SARIMA,52.54,68.04,4.66
+Seasonal naive,70.87,87.1,6.11
